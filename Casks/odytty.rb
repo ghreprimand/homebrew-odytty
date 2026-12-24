@@ -19,8 +19,8 @@
 # macOS release leg landed afterward), so the auto-bump fills the real checksum
 # on the first release that publishes `odytty-<version>-macos-arm64.zip`.
 cask "odytty" do
-  version "0.17.5"
-  sha256 "4af1ef0bc88bfe457791c19c3cf26058d7bf305c6845f3b52116c3566c90dc92"
+  version "0.17.6"
+  sha256 "2e8f2764678ef08f16742d3971b5a01c5f75ea5e3feae87058e11562f4634be1"
 
   url "https://github.com/ghreprimand/odytty/releases/download/v#{version}/odytty-#{version}-macos-arm64.zip"
   name "OdyTTY"
