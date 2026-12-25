@@ -19,12 +19,12 @@
 # macOS release leg landed afterward), so the auto-bump fills the real checksum
 # on the first release that publishes `odytty-<version>-macos-arm64.zip`.
 cask "odytty" do
-  version "0.17.6"
-  sha256 "2e8f2764678ef08f16742d3971b5a01c5f75ea5e3feae87058e11562f4634be1"
+  version "0.17.7"
+  sha256 "a5cb4a841a47f3f132da74ae6e8cab9a100bf7799a6c7ee0d9cb5fd8ab9a787a"
 
   url "https://github.com/ghreprimand/odytty/releases/download/v#{version}/odytty-#{version}-macos-arm64.zip"
   name "OdyTTY"
-  desc "Reliable, GPU-rendered terminal emulator with an OdysseyOS visual identity"
+  desc "GPU-rendered terminal with a retro look, 145 themes and in-app settings"
   homepage "https://github.com/ghreprimand/odytty"
 
   depends_on arch: :arm64
